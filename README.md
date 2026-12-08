@@ -27,8 +27,7 @@ subneteo, Cisco y Linux son el primer paso de un camino mas largo.
 
 [<img src="https://raw.githubusercontent.com/iktan-core/iktan-core/main/networking-basics.png" width="110" alt="Cisco Networking Basics">](https://www.credly.com/badges/4493b443-7df2-46cb-a24c-ead66c7e8570/public_url)
 [<img src="https://raw.githubusercontent.com/iktan-core/iktan-core/main/introduction-to-cybersecurity.png" width="110" alt="Cisco Introduction to Cybersecurity">](https://www.credly.com/badges/c7b96883-bc89-434c-b002-7833fe1c8b3d/public_url)
-
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="8e8c6f48-8b48-4a28-9741-e66c5ef16ac1" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+[<img src="https://images.credly.com/size/110x110/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png" width="110" alt="CCNA: Introduction to Networks">](https://www.credly.com/badges/8e8c6f48-8b48-4a28-9741-e66c5ef16ac1/public_url)
 
 ## En que ando ahora
 
