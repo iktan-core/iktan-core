@@ -52,7 +52,7 @@ perfil conforme avance en mi formacion.
 
 ## Herramientas y stack
 
-![openSUSE](https://img.shields.io/badge/OS-openSUSE-73BA25?logo=opensuse&logoColor=white)
+![openSUSE](https://raw.githubusercontent.com/iktan-core/iktan-core/main/opensuse-badge.svg)
 ![Linux](https://img.shields.io/badge/Sistemas-Linux-FCC624?logo=linux&logoColor=black)
 ![Shell](https://img.shields.io/badge/Scripting-Bash-4EAA25?logo=gnubash&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Redes-Cisco-1BA0D7?logo=cisco)
