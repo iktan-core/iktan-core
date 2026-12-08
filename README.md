@@ -33,7 +33,7 @@ subneteo, Cisco y Linux son el primer paso de un camino mas largo.
 
 - **Redes digitales**: la carrera completa, desde los fundamentos de redes
   hasta la conexion de redes WAN.
-- **Sistemas**: administracion de Debian/Linux y shell scripting.
+- **Sistemas**: administracion de openSUSE/Linux y shell scripting.
 - **Fundamentos de seguridad**: infraestructura defensiva, red team y
   manejo correcto de los datos.
 
